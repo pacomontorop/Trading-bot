@@ -27420,24 +27420,58 @@
     }
   ],
   "ejecucion_apertura": {
-    "fecha": "2026-11-27",
-    "hora_utc": "17:36",
-    "min_desde_apertura": 186.6,
+    "fecha": "2026-11-30",
+    "hora_utc": "14:37",
+    "min_desde_apertura": 7.8,
     "real_activa": false,
     "real_motivo": "auto: paper aún no demuestra edge (gate_real_ok=false)",
     "ejecutados": [],
     "descartados": [
-      "RBRK: max entradas/día paper"
+      "GOOGL: max entradas/día paper",
+      "META: max entradas/día paper",
+      "CRWD: max entradas/día paper",
+      "TSLA: max entradas/día paper"
     ],
     "ajustes_fuentes": {
-      "RBRK": {
-        "base": 6.5,
-        "paper": 6.0,
-        "real": 6.0,
+      "GOOGL": {
+        "base": 6.88,
+        "paper": 7.33,
+        "real": 6.88,
         "partes": {
-          "analistas": 0.15,
-          "opciones": 0.25,
+          "analistas": 0.05,
+          "opciones": 0.5,
+          "sector": 0.4,
+          "macro": -0.5
+        }
+      },
+      "META": {
+        "base": 6.88,
+        "paper": 6.98,
+        "real": 6.88,
+        "partes": {
+          "analistas": 0.2,
+          "sector": 0.4,
+          "macro": -0.5
+        }
+      },
+      "CRWD": {
+        "base": 6.88,
+        "paper": 6.68,
+        "real": 6.68,
+        "partes": {
+          "analistas": 0.7,
           "sector": -0.4,
+          "macro": -0.5
+        }
+      },
+      "TSLA": {
+        "base": 6.88,
+        "paper": 6.58,
+        "real": 6.58,
+        "partes": {
+          "opciones": -0.4,
+          "sector": 0.4,
+          "social": 0.2,
           "macro": -0.5
         }
       }
@@ -27445,14 +27479,14 @@
   },
   "fuentes_extra": {
     "_doc": "scripts/fuentes_extra.py: SEC Form 4, analistas, opciones, corto, sector, Reddit (ApeWisdom), FRED y Fear&Greed. Ajuste acotado ±2; paper usa el ajuste completo, real solo la parte negativa. Una fuente caída = ajuste 0.",
-    "ts": "2026-11-27T17:36Z",
+    "ts": "2026-11-30T14:37Z",
     "macro": {
-      "hy_oas": 3.72,
-      "hy_cambio_20": 0.54,
+      "hy_oas": 3.77,
+      "hy_cambio_20": 0.51,
       "nfci": -0.444,
-      "curva_10a2a": 0.24,
-      "credito_hyg_ief_20": -1.59,
-      "fear_greed": 25.0,
+      "curva_10a2a": 0.25,
+      "credito_hyg_ief_20": -0.53,
+      "fear_greed": 29.4,
       "regimen": "risk_off",
       "ajuste": -0.5
     },
@@ -27460,61 +27494,61 @@
       "fred": {
         "ok": 3,
         "fallos": 0,
-        "ms": 770,
+        "ms": 569,
         "ultimo_error": null
       },
       "cnn_fear_greed": {
         "ok": 1,
         "fallos": 0,
-        "ms": 235,
+        "ms": 199,
         "ultimo_error": null
       },
       "credito_hyg_ief": {
         "ok": 1,
         "fallos": 0,
-        "ms": 252,
+        "ms": 384,
         "ultimo_error": null
       },
       "yahoo_ficha": {
-        "ok": 1,
+        "ok": 4,
         "fallos": 0,
-        "ms": 359,
+        "ms": 1439,
         "ultimo_error": null
       },
       "insiders_sec": {
-        "ok": 1,
+        "ok": 4,
         "fallos": 0,
         "ms": 0,
         "ultimo_error": null
       },
       "insiders": {
-        "ok": 1,
+        "ok": 4,
         "fallos": 0,
-        "ms": 2083,
+        "ms": 11972,
         "ultimo_error": null
       },
       "yahoo_analistas": {
-        "ok": 1,
+        "ok": 4,
         "fallos": 0,
-        "ms": 69,
+        "ms": 461,
         "ultimo_error": null
       },
       "yahoo_opciones": {
-        "ok": 1,
+        "ok": 4,
         "fallos": 0,
-        "ms": 197,
+        "ms": 808,
         "ultimo_error": null
       },
       "sector_alpaca": {
-        "ok": 1,
+        "ok": 4,
         "fallos": 0,
-        "ms": 185,
+        "ms": 751,
         "ultimo_error": null
       },
       "social_apewisdom": {
-        "ok": 1,
+        "ok": 4,
         "fallos": 0,
-        "ms": 600,
+        "ms": 1046,
         "ultimo_error": null
       }
     }
@@ -30356,6 +30390,16 @@
       "descartados": 1,
       "motivos": {
         "max entradas/día paper": 1
+      }
+    },
+    {
+      "fecha": "2026-11-30",
+      "hora_utc": "14:37",
+      "candidatos": 4,
+      "ejecutados": 0,
+      "descartados": 4,
+      "motivos": {
+        "max entradas/día paper": 4
       }
     }
   ],
