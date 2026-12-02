@@ -27683,14 +27683,13 @@
   ],
   "ejecucion_apertura": {
     "fecha": "2026-12-02",
-    "hora_utc": "16:37",
-    "min_desde_apertura": 127.2,
+    "hora_utc": "17:36",
+    "min_desde_apertura": 186.4,
     "real_activa": false,
     "real_motivo": "auto: paper aún no demuestra edge (gate_real_ok=false)",
     "ejecutados": [],
     "descartados": [
-      "PD: score 5.9<6.0",
-      "AAPL: score 5.1<6.0"
+      "PD: score 5.9<6.0"
     ],
     "ajustes_fuentes": {
       "PD": {
@@ -27701,91 +27700,81 @@
           "analistas": -0.15,
           "sector": -0.4
         }
-      },
-      "AAPL": {
-        "base": 5.0,
-        "paper": 5.1,
-        "real": 5.0,
-        "partes": {
-          "insiders": -0.3,
-          "analistas": 0.8,
-          "sector": -0.4
-        }
       }
     }
   },
   "fuentes_extra": {
     "_doc": "scripts/fuentes_extra.py: SEC Form 4, analistas, opciones, corto, sector, Reddit (ApeWisdom), FRED y Fear&Greed. Ajuste acotado ±2; paper usa el ajuste completo, real solo la parte negativa. Una fuente caída = ajuste 0.",
-    "ts": "2026-12-02T16:37Z",
+    "ts": "2026-12-02T17:36Z",
     "macro": {
       "hy_oas": 3.51,
       "hy_cambio_20": 0.11,
       "nfci": -0.407,
       "curva_10a2a": 0.19,
-      "credito_hyg_ief_20": 0.08,
-      "fear_greed": 32.9,
+      "credito_hyg_ief_20": 0.13,
+      "fear_greed": 32.3,
       "regimen": "neutral",
       "ajuste": 0.0
     },
     "estado": {
-      "cnn_fear_greed": {
-        "ok": 1,
-        "fallos": 0,
-        "ms": 57,
-        "ultimo_error": null
-      },
       "fred": {
         "ok": 3,
         "fallos": 0,
-        "ms": 1162,
+        "ms": 345,
+        "ultimo_error": null
+      },
+      "cnn_fear_greed": {
+        "ok": 1,
+        "fallos": 0,
+        "ms": 48,
         "ultimo_error": null
       },
       "credito_hyg_ief": {
         "ok": 1,
         "fallos": 0,
-        "ms": 459,
+        "ms": 50,
         "ultimo_error": null
       },
       "yahoo_ficha": {
-        "ok": 2,
+        "ok": 1,
         "fallos": 0,
-        "ms": 344,
+        "ms": 200,
         "ultimo_error": null
       },
       "insiders_sec": {
-        "ok": 2,
+        "ok": 1,
         "fallos": 0,
         "ms": 0,
         "ultimo_error": null
       },
       "insiders": {
-        "ok": 2,
+        "ok": 1,
         "fallos": 0,
-        "ms": 2868,
+        "ms": 611,
         "ultimo_error": null
       },
       "yahoo_analistas": {
-        "ok": 2,
+        "ok": 1,
         "fallos": 0,
-        "ms": 147,
+        "ms": 54,
         "ultimo_error": null
       },
       "yahoo_opciones": {
-        "ok": 2,
+        "ok": 1,
         "fallos": 0,
-        "ms": 195,
+        "ms": 229,
         "ultimo_error": null
       },
       "sector_alpaca": {
-        "ok": 2,
+        "ok": 1,
         "fallos": 0,
-        "ms": 661,
+        "ms": 57,
         "ultimo_error": null
       },
       "social_apewisdom": {
-        "ok": 2,
+        "ok": 1,
         "fallos": 0,
-        "ms": 2404,
+        "ms": 838,
         "ultimo_error": null
       }
     }
@@ -30766,6 +30755,16 @@
       "descartados": 2,
       "motivos": {
         "score N<N": 2
+      }
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora_utc": "17:36",
+      "candidatos": 1,
+      "ejecutados": 0,
+      "descartados": 1,
+      "motivos": {
+        "score N<N": 1
       }
     }
   ],
