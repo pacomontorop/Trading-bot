@@ -3742,38 +3742,6 @@
       "notas": "1d=+1.5% vol=0.0x 52h_dist=0.0%"
     },
     {
-      "ticker": "IOT",
-      "symbol": "IOT",
-      "estado": "pendiente_ew",
-      "score": 6.69,
-      "score_ajustado": 6.69,
-      "score_breakdown": {
-        "beat_rate": 3.0,
-        "reaccion": 1.19,
-        "revisiones": 1.5,
-        "momentum5d": 1.0,
-        "macro": -0.5,
-        "noticias": 0.5
-      },
-      "accion_recomendada": "entrar_apertura",
-      "fuente": "ew_pipeline_gha",
-      "precio_referencia": 40.49,
-      "runup_tolerance_pct": 5.0,
-      "expira": "2026-12-02T20:00:00Z",
-      "fecha_entrada_prevista": "2026-12-02",
-      "cerrar_antes": "2026-12-03",
-      "earnings_fecha": "2026-12-03",
-      "earnings_timing": "AMC",
-      "consenso_eps": null,
-      "whisper": null,
-      "asimetria_pct": null,
-      "beat_rate": 100.0,
-      "reaccion_media_pct": 3.17,
-      "momentum_5d_pct": 2.57,
-      "analistas": 3,
-      "fecha_scan": "2026-12-02T14:36:08Z"
-    },
-    {
       "ticker": "PD",
       "symbol": "PD",
       "estado": "pendiente_ew",
@@ -3800,9 +3768,9 @@
       "asimetria_pct": null,
       "beat_rate": 100.0,
       "reaccion_media_pct": 3.78,
-      "momentum_5d_pct": -3.48,
+      "momentum_5d_pct": -2.2,
       "analistas": 3,
-      "fecha_scan": "2026-12-02T14:36:08Z"
+      "fecha_scan": "2026-12-02T15:35:32Z"
     }
   ],
   "macro_context": {
@@ -25040,7 +25008,7 @@
     "verificado_contra": "BLS release schedule via WebSearch 2026-09-09"
   },
   "fuentes_estado": {
-    "ts": "2026-12-02T14:36Z",
+    "ts": "2026-12-02T15:35Z",
     "earningswhispers": {
       "ok": false,
       "detalle": "HTTP 410"
@@ -25072,19 +25040,19 @@
       },
       "fred": {
         "ok": true,
-        "detalle": "HY OAS 3.6"
+        "detalle": "HY OAS 3.51"
       },
       "credito_hyg_ief": {
         "ok": true,
-        "detalle": "{'rel20': -0.0}"
+        "detalle": "{'rel20': 0.03}"
       },
       "cnn_fear_greed": {
         "ok": true,
-        "detalle": "{'score': 32.5, 'rating': 'fear'}"
+        "detalle": "{'score': 33.1, 'rating': 'fear'}"
       },
       "apewisdom": {
         "ok": true,
-        "detalle": "{'en_ranking': True, 'rank': 1, 'menciones': 407, 'menciones_24h_antes': 577, 'ratio_24h': 0.71}"
+        "detalle": "{'en_ranking': True, 'rank': 1, 'menciones': 449, 'menciones_24h_antes': 586, 'ratio_24h': 0.77}"
       },
       "yahoo_analistas": {
         "ok": true,
@@ -25092,7 +25060,7 @@
       },
       "yahoo_opciones": {
         "ok": true,
-        "detalle": "C/P 0.38"
+        "detalle": "C/P 1.65"
       },
       "yahoo_ficha": {
         "ok": true,
@@ -25100,35 +25068,21 @@
       },
       "sector_alpaca": {
         "ok": true,
-        "detalle": "{'etf': 'XLK', 'rs5': 1.53, 'rs20': -5.09}"
+        "detalle": "{'etf': 'XLK', 'rs5': 1.29, 'rs20': -5.3}"
       }
     }
   },
   "ew_pipeline_gha": {
-    "ts": "2026-12-02T14:36Z",
+    "ts": "2026-12-02T15:35Z",
     "entrada": "2026-12-02",
     "salida": "2026-12-03",
     "eventos": 32,
     "evaluados": 9,
     "macro": {
-      "vix": 19.43,
+      "vix": 19.27,
       "spy_above_ma50": false
     },
     "top": [
-      {
-        "ticker": "IOT",
-        "score": 6.69,
-        "earnings_fecha": "2026-12-03",
-        "earnings_timing": "AMC",
-        "score_breakdown": {
-          "beat_rate": 3.0,
-          "reaccion": 1.19,
-          "revisiones": 1.5,
-          "momentum5d": 1.0,
-          "macro": -0.5,
-          "noticias": 0.5
-        }
-      },
       {
         "ticker": "PD",
         "score": 6.42,
@@ -25166,6 +25120,20 @@
           "revisiones": 0.75,
           "momentum5d": 1.0,
           "macro": -0.5
+        }
+      },
+      {
+        "ticker": "IOT",
+        "score": 5.69,
+        "earnings_fecha": "2026-12-03",
+        "earnings_timing": "AMC",
+        "score_breakdown": {
+          "beat_rate": 3.0,
+          "reaccion": 1.19,
+          "revisiones": 1.5,
+          "momentum5d": 0.0,
+          "macro": -0.5,
+          "noticias": 0.5
         }
       },
       {
@@ -25209,19 +25177,6 @@
         }
       },
       {
-        "ticker": "SWBI",
-        "score": 3.15,
-        "earnings_fecha": "2026-12-03",
-        "earnings_timing": "AMC",
-        "score_breakdown": {
-          "beat_rate": 1.0,
-          "reaccion": 0.9,
-          "revisiones": 0.75,
-          "momentum5d": 1.0,
-          "macro": -0.5
-        }
-      },
-      {
         "ticker": "GWRE",
         "score": 2.5,
         "earnings_fecha": "2026-12-03",
@@ -25230,6 +25185,19 @@
           "beat_rate": 3.0,
           "reaccion": 0.0,
           "revisiones": 0.0,
+          "momentum5d": 0.0,
+          "macro": -0.5
+        }
+      },
+      {
+        "ticker": "SWBI",
+        "score": 2.15,
+        "earnings_fecha": "2026-12-03",
+        "earnings_timing": "AMC",
+        "score_breakdown": {
+          "beat_rate": 1.0,
+          "reaccion": 0.9,
+          "revisiones": 0.75,
           "momentum5d": 0.0,
           "macro": -0.5
         }
@@ -25247,7 +25215,7 @@
   },
   "ew_cache": {
     "_doc": "Datos de EarningsWhispers obtenidos por GitHub Actions (API con Referer). Úsalos si no puedes llamar a la API. calendario: releaseTime 1=BMO, 3=AMC; total=nº analistas.",
-    "ts": "2026-12-02T14:36Z",
+    "ts": "2026-12-02T15:35Z",
     "calendario": {
       "2026-12-02": [
         {
@@ -25274,6 +25242,13 @@
         {
           "ticker": "BMO",
           "company": "Bank of Montreal",
+          "releaseTime": 1,
+          "total": 7,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "VFS",
+          "company": "VinFast Auto Ltd.",
           "releaseTime": 1,
           "total": 7,
           "fuente": "ew"
@@ -25331,35 +25306,35 @@
           "ticker": "SNOW",
           "company": "Snowflake",
           "releaseTime": 3,
-          "total": 38,
+          "total": 39,
           "fuente": "ew"
         },
         {
           "ticker": "CRM",
           "company": "Salesforce, Inc.",
           "releaseTime": 3,
-          "total": 36,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "NTSK",
-          "company": "Netskope",
-          "releaseTime": 3,
-          "total": 10,
+          "total": 37,
           "fuente": "ew"
         },
         {
           "ticker": "FIVE",
           "company": "Five Below, Inc.",
           "releaseTime": 3,
-          "total": 8,
+          "total": 11,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "NTSK",
+          "company": "Netskope",
+          "releaseTime": 3,
+          "total": 11,
           "fuente": "ew"
         },
         {
           "ticker": "AEO",
           "company": "American Eagle Outfitters, Inc.",
           "releaseTime": 3,
-          "total": 6,
+          "total": 7,
           "fuente": "ew"
         },
         {
@@ -25433,13 +25408,6 @@
           "fuente": "ew"
         },
         {
-          "ticker": "VFS",
-          "company": "VinFast Auto Ltd.",
-          "releaseTime": 1,
-          "total": 0,
-          "fuente": "nasdaq"
-        },
-        {
           "ticker": "NWCL",
           "company": "newcleo plc",
           "releaseTime": null,
@@ -25450,7 +25418,7 @@
           "ticker": "UCFI",
           "company": "CN Healthy Food Tech Group Corp.",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -25464,7 +25432,7 @@
           "ticker": "CAAS",
           "company": "China Automotive Systems, Inc.",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -25478,7 +25446,7 @@
           "ticker": "SJ",
           "company": "Scienjoy Holding Corporation",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -25492,28 +25460,28 @@
           "ticker": "BRLS",
           "company": "Borealis Foods Inc.",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
           "ticker": "OPHI",
           "company": "OptiPhi Computing Ltd.",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
           "ticker": "CETY",
           "company": "Clean Energy Technologies, Inc.",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
           "ticker": "REBN",
           "company": "Reborn Coffee, Inc.",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -25603,6 +25571,13 @@
           "fuente": "ew"
         },
         {
+          "ticker": "BBW",
+          "company": "Build-A-Bear Workshop, Inc.",
+          "releaseTime": 1,
+          "total": 2,
+          "fuente": "ew"
+        },
+        {
           "ticker": "HRL",
           "company": "Hormel Foods Corporation",
           "releaseTime": 1,
@@ -25614,13 +25589,6 @@
           "company": "PVH Corp.",
           "releaseTime": 1,
           "total": 2,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "BBW",
-          "company": "Build-A-Bear Workshop, Inc.",
-          "releaseTime": 1,
-          "total": 1,
           "fuente": "ew"
         },
         {
@@ -26141,6 +26109,13 @@
           "fuente": "ew"
         },
         {
+          "ticker": "CNM",
+          "company": "Core & Main, Inc.",
+          "releaseTime": 1,
+          "total": 2,
+          "fuente": "ew"
+        },
+        {
           "ticker": "OLLI",
           "company": "Ollie's Bargain Outlet Holdings, Inc.",
           "releaseTime": 1,
@@ -26157,13 +26132,6 @@
         {
           "ticker": "BRC",
           "company": "Brady Corporation ",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "CNM",
-          "company": "Core & Main, Inc.",
           "releaseTime": 1,
           "total": 1,
           "fuente": "ew"
@@ -26354,7 +26322,7 @@
           "ticker": "ARQQ",
           "company": "Arqit Quantum Inc.",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -26379,10 +26347,10 @@
           "fuente": "nasdaq"
         },
         {
-          "ticker": "ZENA",
-          "company": "ZenaTech, Inc.",
+          "ticker": "DAVA",
+          "company": "Endava plc",
           "releaseTime": null,
-          "total": 1,
+          "total": 2,
           "fuente": "nasdaq"
         },
         {
@@ -26393,10 +26361,10 @@
           "fuente": "nasdaq"
         },
         {
-          "ticker": "DAVA",
-          "company": "Endava plc",
+          "ticker": "ZENA",
+          "company": "ZenaTech, Inc.",
           "releaseTime": null,
-          "total": 2,
+          "total": 1,
           "fuente": "nasdaq"
         },
         {
@@ -26431,7 +26399,7 @@
           "ticker": "FRGT",
           "company": "Freight Technologies, Inc.",
           "releaseTime": null,
-          "total": 1,
+          "total": 0,
           "fuente": "nasdaq"
         }
       ]
@@ -26474,7 +26442,7 @@
         "earnings_fecha": "2026-12-03",
         "earnings_timing": "AMC",
         "beat_rate": 100.0,
-        "reaccion_media_pct": 8.55,
+        "reaccion_media_pct": 5.34,
         "score": 3.25
       },
       "GWRE": {
@@ -26505,7 +26473,7 @@
         "earnings_timing": "AMC",
         "beat_rate": 100.0,
         "reaccion_media_pct": 3.17,
-        "score": 6.69
+        "score": 5.69
       },
       "PD": {
         "consenso_eps": null,
@@ -26525,7 +26493,7 @@
         "earnings_timing": "AMC",
         "beat_rate": 62.5,
         "reaccion_media_pct": 2.41,
-        "score": 3.15
+        "score": 2.15
       }
     },
     "resultados_hoy": [
