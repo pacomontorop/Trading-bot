@@ -24977,14 +24977,14 @@
     "verificado_contra": "BLS release schedule via WebSearch 2026-09-09"
   },
   "fuentes_estado": {
-    "ts": "2026-12-03T19:36Z",
+    "ts": "2026-12-03T21:08Z",
     "earningswhispers": {
       "ok": false,
       "detalle": "HTTP 410"
     },
     "nasdaq_calendar": {
       "ok": true,
-      "detalle": "48 filas"
+      "detalle": "49 filas"
     },
     "alpaca_datos": {
       "ok": true,
@@ -25013,15 +25013,15 @@
       },
       "credito_hyg_ief": {
         "ok": true,
-        "detalle": "{'rel20': -0.07}"
+        "detalle": "{'rel20': 0.04}"
       },
       "cnn_fear_greed": {
         "ok": true,
-        "detalle": "{'score': 47.3, 'rating': 'neutral'}"
+        "detalle": "{'score': 46.9, 'rating': 'neutral'}"
       },
       "apewisdom": {
         "ok": true,
-        "detalle": "{'en_ranking': True, 'rank': 1, 'menciones': 732, 'menciones_24h_antes': 420, 'ratio_24h': 1.74}"
+        "detalle": "{'en_ranking': True, 'rank': 1, 'menciones': 740, 'menciones_24h_antes': 429, 'ratio_24h': 1.72}"
       },
       "yahoo_analistas": {
         "ok": true,
@@ -25029,7 +25029,7 @@
       },
       "yahoo_opciones": {
         "ok": true,
-        "detalle": "C/P 1.51"
+        "detalle": "C/P 1.45"
       },
       "yahoo_ficha": {
         "ok": true,
@@ -25037,21 +25037,107 @@
       },
       "sector_alpaca": {
         "ok": true,
-        "detalle": "{'etf': 'XLK', 'rs5': 3.97, 'rs20': -1.83}"
+        "detalle": "{'etf': 'XLK', 'rs5': 4.13, 'rs20': -1.69}"
       }
     }
   },
   "ew_pipeline_gha": {
-    "ts": "2026-12-03T19:36Z",
-    "entrada": "2026-12-03",
-    "salida": "2026-12-04",
-    "eventos": 9,
-    "evaluados": 0,
+    "ts": "2026-12-03T21:08Z",
+    "entrada": "2026-12-04",
+    "salida": "2026-12-07",
+    "eventos": 34,
+    "evaluados": 7,
     "macro": {
-      "vix": 18.67,
+      "vix": 18.63,
       "spy_above_ma50": false
     },
-    "top": []
+    "top": [
+      {
+        "ticker": "OLLI",
+        "score": 3.54,
+        "earnings_fecha": "2026-12-08",
+        "earnings_timing": "BMO",
+        "score_breakdown": {
+          "beat_rate": 1.0,
+          "reaccion": 0.54,
+          "revisiones": 1.5,
+          "momentum5d": 1.0,
+          "macro": -0.5
+        }
+      },
+      {
+        "ticker": "DRVN",
+        "score": 2.71,
+        "earnings_fecha": "2026-12-08",
+        "earnings_timing": "desconocido",
+        "score_breakdown": {
+          "beat_rate": 3.0,
+          "reaccion": 0.21,
+          "revisiones": -1.0,
+          "momentum5d": 1.0,
+          "macro": -0.5
+        }
+      },
+      {
+        "ticker": "TOL",
+        "score": 2.0,
+        "earnings_fecha": "2026-12-07",
+        "earnings_timing": "AMC",
+        "score_breakdown": {
+          "beat_rate": 2.0,
+          "reaccion": 0.0,
+          "revisiones": 0.0,
+          "momentum5d": 0.0,
+          "macro": -0.5,
+          "noticias": 0.5
+        }
+      },
+      {
+        "ticker": "AZO",
+        "score": 0.0,
+        "earnings_fecha": "2026-12-08",
+        "earnings_timing": "BMO",
+        "score_breakdown": {
+          "beat_rate": -1.0,
+          "reaccion": -0.5,
+          "revisiones": -1.0,
+          "momentum5d": 0.0,
+          "macro": -0.5
+        }
+      },
+      {
+        "ticker": "ODC",
+        "score": 0.0,
+        "earnings_fecha": "2026-12-07",
+        "earnings_timing": "AMC",
+        "score_breakdown": {
+          "beat_rate": -1.0,
+          "momentum5d": 1.0,
+          "macro": -0.5
+        }
+      },
+      {
+        "ticker": "SGU",
+        "score": 0.0,
+        "earnings_fecha": "2026-12-07",
+        "earnings_timing": "AMC",
+        "score_breakdown": {
+          "beat_rate": -1.0,
+          "momentum5d": 1.0,
+          "macro": -0.5
+        }
+      },
+      {
+        "ticker": "ARQQ",
+        "score": 0.0,
+        "earnings_fecha": "2026-12-08",
+        "earnings_timing": "desconocido",
+        "score_breakdown": {
+          "momentum5d": -1.5,
+          "macro": -0.5
+        }
+      }
+    ]
   },
   "selftest": {
     "ts": "2026-12-03T15:50Z",
@@ -25064,388 +25150,8 @@
   },
   "ew_cache": {
     "_doc": "Datos de EarningsWhispers obtenidos por GitHub Actions (API con Referer). Úsalos si no puedes llamar a la API. calendario: releaseTime 1=BMO, 3=AMC; total=nº analistas.",
-    "ts": "2026-12-03T19:36Z",
+    "ts": "2026-12-03T21:08Z",
     "calendario": {
-      "2026-12-03": [
-        {
-          "ticker": "DG",
-          "company": "Dollar General Corporation",
-          "releaseTime": 1,
-          "total": 18,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "KR",
-          "company": "The Kroger Co.",
-          "releaseTime": 1,
-          "total": 12,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "CSIQ",
-          "company": "Canadian Solar Inc",
-          "releaseTime": 1,
-          "total": 11,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "TD",
-          "company": "The Toronto-Dominion Bank",
-          "releaseTime": 1,
-          "total": 8,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "RY",
-          "company": "Royal Bank of Canada",
-          "releaseTime": 1,
-          "total": 5,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "VSXY",
-          "company": "Victoria's Secret & Co.",
-          "releaseTime": 1,
-          "total": 5,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "BBW",
-          "company": "Build-A-Bear Workshop, Inc.",
-          "releaseTime": 1,
-          "total": 4,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "HRL",
-          "company": "Hormel Foods Corporation",
-          "releaseTime": 1,
-          "total": 4,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "SAIC",
-          "company": "Science Applications International Corporation",
-          "releaseTime": 1,
-          "total": 3,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "CM",
-          "company": "Canadian Imperial Bank of Commerce",
-          "releaseTime": 1,
-          "total": 2,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "PVH",
-          "company": "PVH Corp.",
-          "releaseTime": 1,
-          "total": 2,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "BF.B",
-          "company": "Brown-Forman Corporation",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "CAL",
-          "company": "Caleres, Inc.",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "DOO",
-          "company": "BRP Inc.",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "DSC",
-          "company": "DSC Holdings Ltd",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "GCO",
-          "company": "Genesco Inc.",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "LE",
-          "company": "Lands' End, Inc.",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "MNY",
-          "company": "MoneyHero Limited",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "T.CM",
-          "company": "Canadian Imperial Bank of Commerce",
-          "releaseTime": 1,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "BF.A",
-          "company": "Brown-Forman Corporation",
-          "releaseTime": 1,
-          "total": 0,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "DXLG",
-          "company": "Destination XL Group, Inc.",
-          "releaseTime": 1,
-          "total": 0,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "HOV",
-          "company": "Hovnanian Enterprises, Inc.",
-          "releaseTime": 1,
-          "total": 0,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "REX",
-          "company": "REX American Resources Corporation",
-          "releaseTime": 1,
-          "total": 0,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "DOCU",
-          "company": "Docusign, Inc.",
-          "releaseTime": 3,
-          "total": 30,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "ULTA",
-          "company": "Ulta Beauty, Inc.",
-          "releaseTime": 3,
-          "total": 25,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "VEEV",
-          "company": "Veeva Systems Inc.",
-          "releaseTime": 3,
-          "total": 13,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "AGX",
-          "company": "Argan Inc.",
-          "releaseTime": 3,
-          "total": 10,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "IOT",
-          "company": "Samsara Inc. ",
-          "releaseTime": 3,
-          "total": 9,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "PATH",
-          "company": "UiPath, Inc.",
-          "releaseTime": 3,
-          "total": 8,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "GWRE",
-          "company": "Guidewire Software, Inc.",
-          "releaseTime": 3,
-          "total": 6,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "TTAN",
-          "company": "ServiceTitan, Inc.",
-          "releaseTime": 3,
-          "total": 5,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "PD",
-          "company": "PagerDuty, Inc.",
-          "releaseTime": 3,
-          "total": 4,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "S",
-          "company": "SentinelOne, Inc. ",
-          "releaseTime": 3,
-          "total": 4,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "SWBI",
-          "company": "Smith & Wesson Brands, Inc.",
-          "releaseTime": 3,
-          "total": 3,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "CHPT",
-          "company": "ChargePoint Holdings, Inc.",
-          "releaseTime": 3,
-          "total": 2,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "CURV",
-          "company": "Torrid Holdings Inc. ",
-          "releaseTime": 3,
-          "total": 2,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "ZUMZ",
-          "company": "Zumiez Inc.",
-          "releaseTime": 3,
-          "total": 2,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "COO",
-          "company": "CooperCompanies, Inc.",
-          "releaseTime": 3,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "IDT",
-          "company": "IDT Corp.",
-          "releaseTime": 3,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "WLTH",
-          "company": "Wealthfront Corporation",
-          "releaseTime": 3,
-          "total": 1,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "LX",
-          "company": "LexinFintech Holdings Ltd.",
-          "releaseTime": 3,
-          "total": 0,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "TPCS",
-          "company": "TechPrecision Corporation",
-          "releaseTime": 3,
-          "total": 0,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "HUBG",
-          "company": "Hub Group, Inc.",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "QUIT",
-          "company": "Achieve Life Sciences, Inc. ",
-          "releaseTime": null,
-          "total": 5,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "HUCK",
-          "company": "Huckleberry.ai, Inc.",
-          "releaseTime": null,
-          "total": 0,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "ICG",
-          "company": "Intchains Group Limited",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "DOYU",
-          "company": "DouYu International Holdings Limited",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "BZAI",
-          "company": "Blaize Holdings, Inc.",
-          "releaseTime": null,
-          "total": 1,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "SHPH",
-          "company": "Shuttle Pharmaceuticals Holdings, Inc.",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "PRT",
-          "company": "PermRock Royalty Trust",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "DTSS",
-          "company": "Datasea Intelligent Technology Ltd.",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "MTR",
-          "company": "Mesa Royalty Trust",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "SEGG",
-          "company": "Sports Entertainment Gaming Global Corporation ",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "ITP",
-          "company": "IT Tech Packaging, Inc.",
-          "releaseTime": null,
-          "total": 3,
-          "fuente": "nasdaq"
-        }
-      ],
       "2026-12-04": [
         {
           "ticker": "KNOP",
@@ -25486,7 +25192,7 @@
           "ticker": "TORO",
           "company": "Toro Corp.",
           "releaseTime": null,
-          "total": 2,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -25500,7 +25206,7 @@
           "ticker": "NORD",
           "company": "Nordicus Partners Corporation",
           "releaseTime": null,
-          "total": 2,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -25528,7 +25234,7 @@
           "ticker": "SCLX",
           "company": "Scilex Holding Company",
           "releaseTime": null,
-          "total": 2,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -26087,7 +25793,7 @@
           "ticker": "UCFI",
           "company": "CN Healthy Food Tech Group Corp.",
           "releaseTime": null,
-          "total": 0,
+          "total": 5,
           "fuente": "nasdaq"
         },
         {
@@ -26122,14 +25828,14 @@
           "ticker": "NTRB",
           "company": "Nutriband Inc.",
           "releaseTime": null,
-          "total": 0,
+          "total": 5,
           "fuente": "nasdaq"
         },
         {
           "ticker": "LITB",
           "company": "LightInTheBox Holding Co., Ltd.",
           "releaseTime": null,
-          "total": 0,
+          "total": 5,
           "fuente": "nasdaq"
         },
         {
@@ -26164,35 +25870,35 @@
           "ticker": "OPHI",
           "company": "OptiPhi Computing Ltd.",
           "releaseTime": null,
-          "total": 0,
+          "total": 5,
           "fuente": "nasdaq"
         },
         {
           "ticker": "CETY",
           "company": "Clean Energy Technologies, Inc.",
           "releaseTime": null,
-          "total": 0,
+          "total": 5,
           "fuente": "nasdaq"
         },
         {
           "ticker": "REBN",
           "company": "Reborn Coffee, Inc.",
           "releaseTime": null,
-          "total": 0,
+          "total": 5,
           "fuente": "nasdaq"
         },
         {
           "ticker": "ALAR",
           "company": "Alarum Technologies Ltd.",
           "releaseTime": null,
-          "total": 0,
+          "total": 5,
           "fuente": "nasdaq"
         },
         {
           "ticker": "EOCN",
           "company": "Eocene Ltd.",
           "releaseTime": null,
-          "total": 0,
+          "total": 5,
           "fuente": "nasdaq"
         },
         {
@@ -26216,21 +25922,393 @@
           "total": 5,
           "fuente": "nasdaq"
         }
+      ],
+      "2026-12-10": [
+        {
+          "ticker": "CIEN",
+          "company": "Ciena Corporation",
+          "releaseTime": 1,
+          "total": 5,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "VRA",
+          "company": "Vera Bradley, Inc.",
+          "releaseTime": 1,
+          "total": 2,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "BIRK",
+          "company": "Birkenstock Holding plc",
+          "releaseTime": 1,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "DLTH",
+          "company": "Duluth Holdings Inc.",
+          "releaseTime": 1,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "HOFT",
+          "company": "Hooker Furnishings Corporation",
+          "releaseTime": 1,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "LOVE",
+          "company": "The Lovesac Company",
+          "releaseTime": 1,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "UEC",
+          "company": "Uranium Energy Corp.",
+          "releaseTime": 1,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "LIVE",
+          "company": "Live Ventures Incorporated",
+          "releaseTime": 1,
+          "total": 0,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "RENT",
+          "company": "Rent the Runway, Inc.",
+          "releaseTime": 1,
+          "total": 0,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "PL",
+          "company": "Planet Labs PBC ",
+          "releaseTime": 3,
+          "total": 11,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "COST",
+          "company": "Costco Wholesale Corporation",
+          "releaseTime": 3,
+          "total": 4,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "RH",
+          "company": "RH",
+          "releaseTime": 3,
+          "total": 4,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "MITK",
+          "company": "Mitek Systems, Inc.",
+          "releaseTime": 3,
+          "total": 2,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "LAKE",
+          "company": "Lakeland Industries, Inc.",
+          "releaseTime": 3,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "NX",
+          "company": "Quanex Building Products Corporation",
+          "releaseTime": 3,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "SFIX",
+          "company": "Stitch Fix, Inc.",
+          "releaseTime": 3,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "FIZZ",
+          "company": "National Beverage Corp.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "KMTS",
+          "company": "Kestra Medical Technologies, Ltd.",
+          "releaseTime": null,
+          "total": 5,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "VZLA",
+          "company": "Vizsla Silver Corp.",
+          "releaseTime": null,
+          "total": 0,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "UROY",
+          "company": "Uranium Royalty Corp.",
+          "releaseTime": null,
+          "total": 1,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "FEIM",
+          "company": "Frequency Electronics, Inc.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "FWDI",
+          "company": "Forward Industries, Inc.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "IMPP",
+          "company": "Imperial Petroleum Inc.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "LEE",
+          "company": "Lee Enterprises, Incorporated",
+          "releaseTime": 1,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "MAYS",
+          "company": "J. W. Mays, Inc.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "RFL",
+          "company": "Rafael Holdings, Inc.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "CMTL",
+          "company": "Comtech Telecommunications Corp.",
+          "releaseTime": null,
+          "total": 1,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "BCTX",
+          "company": "BriaCell Therapeutics Corp.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "CIIT",
+          "company": "Tianci International, Inc.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        }
       ]
     },
-    "tickers": {},
+    "tickers": {
+      "TOL": {
+        "consenso_eps": null,
+        "whisper": null,
+        "asimetria_pct": null,
+        "earnings_fecha": "2026-12-07",
+        "earnings_timing": "AMC",
+        "beat_rate": 75.0,
+        "reaccion_media_pct": -0.6,
+        "score": 2.0
+      },
+      "AZO": {
+        "consenso_eps": null,
+        "whisper": null,
+        "asimetria_pct": null,
+        "earnings_fecha": "2026-12-08",
+        "earnings_timing": "BMO",
+        "beat_rate": 37.5,
+        "reaccion_media_pct": -2.76,
+        "score": 0.0
+      },
+      "OLLI": {
+        "consenso_eps": null,
+        "whisper": null,
+        "asimetria_pct": null,
+        "earnings_fecha": "2026-12-08",
+        "earnings_timing": "BMO",
+        "beat_rate": 62.5,
+        "reaccion_media_pct": 1.43,
+        "score": 3.54
+      },
+      "DRVN": {
+        "consenso_eps": null,
+        "whisper": null,
+        "asimetria_pct": null,
+        "earnings_fecha": "2026-12-08",
+        "earnings_timing": "desconocido",
+        "beat_rate": 100.0,
+        "reaccion_media_pct": 0.55,
+        "score": 2.71
+      },
+      "ODC": {
+        "consenso_eps": null,
+        "whisper": null,
+        "asimetria_pct": null,
+        "earnings_fecha": "2026-12-07",
+        "earnings_timing": "AMC",
+        "beat_rate": 37.5,
+        "reaccion_media_pct": null,
+        "score": 0.0
+      },
+      "SGU": {
+        "consenso_eps": null,
+        "whisper": null,
+        "asimetria_pct": null,
+        "earnings_fecha": "2026-12-07",
+        "earnings_timing": "AMC",
+        "beat_rate": 25.0,
+        "reaccion_media_pct": null,
+        "score": 0.0
+      },
+      "ARQQ": {
+        "consenso_eps": null,
+        "whisper": null,
+        "asimetria_pct": null,
+        "earnings_fecha": "2026-12-08",
+        "earnings_timing": "desconocido",
+        "beat_rate": null,
+        "reaccion_media_pct": null,
+        "score": 0.0
+      }
+    },
     "resultados_hoy": [
       {
-        "ticker": "BF.B",
-        "epsDate": "2026-12-03T08:00:00",
-        "eps": 0.48,
-        "estimate": 0.46,
-        "whisper": 0.48,
-        "revenue": 1015.0,
-        "revenueEstimate": 1050.0,
-        "earningsSurprise": 0,
-        "revenueSurprise": -0.03333333333333333,
-        "subject": "Brown-Forman Reported In-line with Expectations, Reaffirms"
+        "ticker": "DOCU",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 1.25,
+        "estimate": 1.17,
+        "whisper": 1.23,
+        "revenue": 896.906,
+        "revenueEstimate": 888.69,
+        "earningsSurprise": 0.016260162601626018,
+        "revenueSurprise": 0.00924506858409569,
+        "subject": "Docusign Beat Expectations, Sees Revenue Above Estimates"
+      },
+      {
+        "ticker": "ULTA",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 5.9,
+        "estimate": 5.71,
+        "whisper": 5.8,
+        "revenue": 3081.492,
+        "revenueEstimate": 3000.0,
+        "earningsSurprise": 0.017241379310344827,
+        "revenueSurprise": 0.027164,
+        "subject": "Ulta Beauty Beat Expectations, Raises Guidance"
+      },
+      {
+        "ticker": "VEEV",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 2.4,
+        "estimate": 2.33,
+        "whisper": 2.39,
+        "revenue": 953.436,
+        "revenueEstimate": 933.79,
+        "earningsSurprise": 0.0041841004184100415,
+        "revenueSurprise": 0.021038991636235127,
+        "subject": "Veeva Systems Beat Expectations, Sees Revenue Above Estimates"
+      },
+      {
+        "ticker": "AGX",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 4.35,
+        "estimate": 3.39,
+        "whisper": 3.61,
+        "revenue": 412.88,
+        "revenueEstimate": 375.4,
+        "earningsSurprise": 0.20498614958448755,
+        "revenueSurprise": 0.09984017048481619,
+        "subject": "Argan Beat Expectations"
+      },
+      {
+        "ticker": "GWRE",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 0.9,
+        "estimate": 0.78,
+        "whisper": 0.83,
+        "revenue": 381.369,
+        "revenueEstimate": 376.16,
+        "earningsSurprise": 0.08433734939759036,
+        "revenueSurprise": 0.013847830710336028,
+        "subject": "Guidewire Software Beat Expectations, Lowers Guidance"
+      },
+      {
+        "ticker": "S",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 0.11,
+        "estimate": 0.09,
+        "whisper": 0.1,
+        "revenue": 314.676,
+        "revenueEstimate": 310.03,
+        "earningsSurprise": 0.1,
+        "revenueSurprise": 0.01498564655033384,
+        "subject": "SentinelOne, Inc. Beat Expectations, Sees Revenue Above Estimates"
+      },
+      {
+        "ticker": "TTAN",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 0.35,
+        "estimate": 0.26,
+        "whisper": 0.28,
+        "revenue": 295.982,
+        "revenueEstimate": 286.33,
+        "earningsSurprise": 0.25,
+        "revenueSurprise": 0.033709356337093564,
+        "subject": "ServiceTitan Beat Expectations, Guides In-line"
+      },
+      {
+        "ticker": "PD",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 0.42,
+        "estimate": 0.35,
+        "whisper": 0.39,
+        "revenue": 126.014,
+        "revenueEstimate": 124.09,
+        "earningsSurprise": 0.07692307692307693,
+        "revenueSurprise": 0.01550487549359336,
+        "subject": "PagerDuty Beat Expectations, Guides Above Estimates"
+      },
+      {
+        "ticker": "SWBI",
+        "epsDate": "2026-12-03T16:05:00",
+        "eps": 0.15,
+        "estimate": 999.0,
+        "whisper": 999,
+        "revenue": 151.844,
+        "revenueEstimate": 0.000999,
+        "earningsSurprise": null,
+        "revenueSurprise": 151994.995995996,
+        "subject": "Smith & Wesson Brands Reported Earnings"
       },
       {
         "ticker": "VSXY",
@@ -26305,18 +26383,6 @@
         "subject": "Build-A-Bear Workshop Missed Consensus Estimates, Lowers Guidance"
       },
       {
-        "ticker": "CAL",
-        "epsDate": "2026-12-03T06:45:00",
-        "eps": 0.6,
-        "estimate": 0.6,
-        "whisper": 999,
-        "revenue": 792.189,
-        "revenueEstimate": 792.1,
-        "earningsSurprise": 0,
-        "revenueSurprise": 0.00011235955056179776,
-        "subject": "Caleres Reported In-line with Estimates, Guides Below Estimates"
-      },
-      {
         "ticker": "HRL",
         "epsDate": "2026-12-03T06:30:00",
         "eps": 0.34,
@@ -26353,18 +26419,6 @@
         "subject": "Canadian Solar Missed Expectations, Sees Revenue Below Estimates"
       },
       {
-        "ticker": "DSGX",
-        "epsDate": "2026-12-02T17:00:00",
-        "eps": 0.58,
-        "estimate": 0.61,
-        "whisper": 0.63,
-        "revenue": 218.345,
-        "revenueEstimate": 214.65,
-        "earningsSurprise": -0.07936507936507936,
-        "revenueSurprise": 0.017214069415327278,
-        "subject": "Descartes Systems Group Missed Expectations"
-      },
-      {
         "ticker": "PHR",
         "epsDate": "2026-12-02T16:06:00",
         "eps": 0.07,
@@ -26377,28 +26431,16 @@
         "subject": "Phreesia Missed Expectations, Narrows Guidance"
       },
       {
-        "ticker": "AOUT",
+        "ticker": "AI",
         "epsDate": "2026-12-02T16:05:00",
-        "eps": 0.45,
-        "estimate": 0.33,
-        "whisper": 999,
-        "revenue": 61.921,
-        "revenueEstimate": 59.0,
-        "earningsSurprise": 0.36363636363636365,
-        "revenueSurprise": 0.04950847457627119,
-        "subject": "American Outdoor Brands Beat Consensus Estimates, Narrows Guidance"
-      },
-      {
-        "ticker": "TLYS",
-        "epsDate": "2026-12-02T16:05:00",
-        "eps": 0.1,
-        "estimate": 0.09,
-        "whisper": 999,
-        "revenue": 151.86,
-        "revenueEstimate": 152.5,
-        "earningsSurprise": 0.1111111111111111,
-        "revenueSurprise": -0.00419672131147541,
-        "subject": "Tilly's Beat Consensus Estimates, Guides Below Estimates"
+        "eps": -0.52,
+        "estimate": -0.22,
+        "whisper": -0.18,
+        "revenue": 53.245,
+        "revenueEstimate": 53.09,
+        "earningsSurprise": -1.8888888888888888,
+        "revenueSurprise": 0.0029195705405914486,
+        "subject": "C3.ai, Inc. Missed Expectations, Withdraws Guidance"
       },
       {
         "ticker": "AEO",
@@ -26435,18 +26477,6 @@
         "earningsSurprise": -0.14925373134328357,
         "revenueSurprise": 0.05174242424242424,
         "subject": "Snowflake Missed Expectations, Sees Revenue Above Estimates"
-      },
-      {
-        "ticker": "AI",
-        "epsDate": "2026-12-02T16:05:00",
-        "eps": -0.52,
-        "estimate": -0.22,
-        "whisper": -0.18,
-        "revenue": 53.245,
-        "revenueEstimate": 53.09,
-        "earningsSurprise": -1.8888888888888888,
-        "revenueSurprise": 0.0029195705405914486,
-        "subject": "C3.ai, Inc. Missed Expectations, Withdraws Guidance"
       },
       {
         "ticker": "BLBD",
@@ -26509,18 +26539,6 @@
         "subject": "Cracker Barrel Old Country Store Beat Expectations, Raises Guidance In-line with Estimates"
       },
       {
-        "ticker": "CXM",
-        "epsDate": "2026-12-02T07:05:00",
-        "eps": 0.11,
-        "estimate": 0.11,
-        "whisper": 0.12,
-        "revenue": 215.544,
-        "revenueEstimate": 215.47,
-        "earningsSurprise": -0.08333333333333333,
-        "revenueSurprise": 0.0003434352810135982,
-        "subject": "Sprinklr Missed Expectations, Guides Below Estimates"
-      },
-      {
         "ticker": "M",
         "epsDate": "2026-12-02T06:55:00",
         "eps": -0.06,
@@ -26555,18 +26573,6 @@
         "earningsSurprise": 0.0037593984962406013,
         "revenueSurprise": 14117687.688688688,
         "subject": "Bank of Montreal Beat Consensus Estimates"
-      },
-      {
-        "ticker": "DCI",
-        "epsDate": "2026-12-02T06:00:00",
-        "eps": 1.07,
-        "estimate": 0.97,
-        "whisper": 0.95,
-        "revenue": 1028.7,
-        "revenueEstimate": 1020.0,
-        "earningsSurprise": 0.12631578947368421,
-        "revenueSurprise": 0.008529411764705883,
-        "subject": "Donaldson Company Beat Expectations, Raises Earnings Guidance In-line with Estimates"
       },
       {
         "ticker": "BNS",
@@ -26617,18 +26623,6 @@
         "subject": "Asana Missed Expectations, Guides In-line"
       },
       {
-        "ticker": "BOX",
-        "epsDate": "2026-12-01T16:05:00",
-        "eps": 0.44,
-        "estimate": 0.39,
-        "whisper": 0.4,
-        "revenue": 333.049,
-        "revenueEstimate": 329.15,
-        "earningsSurprise": 0.1,
-        "revenueSurprise": 0.011845663071547927,
-        "subject": "Box Beat Expectations, Sees Revenue Above Estimates"
-      },
-      {
         "ticker": "NCNO",
         "epsDate": "2026-12-01T16:05:00",
         "eps": 0.06,
@@ -26641,16 +26635,16 @@
         "subject": "nCino Missed Expectations, Sees Revenue Below Estimates"
       },
       {
-        "ticker": "GTLB",
+        "ticker": "BOX",
         "epsDate": "2026-12-01T16:05:00",
-        "eps": 0.24,
-        "estimate": 0.2,
-        "whisper": 0.25,
-        "revenue": 293.608,
-        "revenueEstimate": 282.07,
-        "earningsSurprise": -0.04,
-        "revenueSurprise": 0.04090473995816641,
-        "subject": "GitLab Missed Expectations, Sees Revenue Above Estimates"
+        "eps": 0.44,
+        "estimate": 0.39,
+        "whisper": 0.4,
+        "revenue": 333.049,
+        "revenueEstimate": 329.15,
+        "earningsSurprise": 0.1,
+        "revenueSurprise": 0.011845663071547927,
+        "subject": "Box Beat Expectations, Sees Revenue Above Estimates"
       },
       {
         "ticker": "MRVL",
@@ -26663,6 +26657,18 @@
         "earningsSurprise": -0.02631578947368421,
         "revenueSurprise": -0.0015189873417721519,
         "subject": "Marvell Technology, Inc. Missed Expectations, Guides Above Estimates"
+      },
+      {
+        "ticker": "GTLB",
+        "epsDate": "2026-12-01T16:05:00",
+        "eps": 0.24,
+        "estimate": 0.2,
+        "whisper": 0.25,
+        "revenue": 293.608,
+        "revenueEstimate": 282.07,
+        "earningsSurprise": -0.04,
+        "revenueSurprise": 0.04090473995816641,
+        "subject": "GitLab Missed Expectations, Sees Revenue Above Estimates"
       },
       {
         "ticker": "CRDO",
@@ -26687,30 +26693,6 @@
         "earningsSurprise": -0.061452513966480445,
         "revenueSurprise": 0.029056251069599675,
         "subject": "MongoDB Missed Expectations, Guides Above Estimates"
-      },
-      {
-        "ticker": "CRNC",
-        "epsDate": "2026-12-01T16:05:00",
-        "eps": -0.15,
-        "estimate": 0.03,
-        "whisper": 999,
-        "revenue": 62.913,
-        "revenueEstimate": 64.62,
-        "earningsSurprise": -6,
-        "revenueSurprise": -0.02641597028783658,
-        "subject": "Cerence Missed Consensus Estimates, Sees Revenue Above Estimates"
-      },
-      {
-        "ticker": "HQY",
-        "epsDate": "2026-12-01T16:01:00",
-        "eps": 1.28,
-        "estimate": 1.16,
-        "whisper": 1.2,
-        "revenue": 350.157,
-        "revenueEstimate": 347.64,
-        "earningsSurprise": 0.06666666666666667,
-        "revenueSurprise": 0.007240248532965137,
-        "subject": "HealthEquity Beat Expectations, Raises Guidance"
       },
       {
         "ticker": "OKTA",
