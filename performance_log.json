@@ -27603,35 +27603,37 @@
   ],
   "ejecucion_apertura": {
     "fecha": "2026-12-03",
-    "hora_utc": "15:36",
-    "min_desde_apertura": 66.5,
+    "hora_utc": "16:03",
+    "min_desde_apertura": 93.1,
     "real_activa": false,
     "real_motivo": "auto: paper aún no demuestra edge (gate_real_ok=false)",
     "ejecutados": [],
     "descartados": [
-      "TQQQ: score 5.2<6.0"
+      "MU: runup +6.8%>5%"
     ],
     "ajustes_fuentes": {
-      "TQQQ": {
-        "base": 5.0,
-        "paper": 5.25,
-        "real": 5.0,
+      "MU": {
+        "base": 6.88,
+        "paper": 7.18,
+        "real": 6.88,
         "partes": {
-          "opciones": 0.25
+          "analistas": 0.2,
+          "opciones": 0.25,
+          "sector": -0.15
         }
       }
     }
   },
   "fuentes_extra": {
     "_doc": "scripts/fuentes_extra.py: SEC Form 4, analistas, opciones, corto, sector, Reddit (ApeWisdom), FRED y Fear&Greed. Ajuste acotado ±2; paper usa el ajuste completo, real solo la parte negativa. Una fuente caída = ajuste 0.",
-    "ts": "2026-12-03T15:36Z",
+    "ts": "2026-12-03T16:03Z",
     "macro": {
       "hy_oas": 3.48,
       "hy_cambio_20": 0.16,
       "nfci": -0.407,
       "curva_10a2a": 0.21,
-      "credito_hyg_ief_20": -0.15,
-      "fear_greed": 46.8,
+      "credito_hyg_ief_20": -0.0,
+      "fear_greed": 47.4,
       "regimen": "neutral",
       "ajuste": 0.0
     },
@@ -27639,25 +27641,25 @@
       "fred": {
         "ok": 3,
         "fallos": 0,
-        "ms": 690,
+        "ms": 425,
         "ultimo_error": null
       },
       "cnn_fear_greed": {
         "ok": 1,
         "fallos": 0,
-        "ms": 162,
+        "ms": 224,
         "ultimo_error": null
       },
       "credito_hyg_ief": {
         "ok": 1,
         "fallos": 0,
-        "ms": 281,
+        "ms": 802,
         "ultimo_error": null
       },
       "yahoo_ficha": {
         "ok": 1,
         "fallos": 0,
-        "ms": 476,
+        "ms": 225,
         "ultimo_error": null
       },
       "insiders_sec": {
@@ -27669,31 +27671,31 @@
       "insiders": {
         "ok": 1,
         "fallos": 0,
-        "ms": 234,
+        "ms": 532,
         "ultimo_error": null
       },
       "yahoo_analistas": {
         "ok": 1,
         "fallos": 0,
-        "ms": 303,
+        "ms": 126,
         "ultimo_error": null
       },
       "yahoo_opciones": {
         "ok": 1,
         "fallos": 0,
-        "ms": 225,
+        "ms": 206,
         "ultimo_error": null
       },
       "sector_alpaca": {
         "ok": 1,
         "fallos": 0,
-        "ms": 0,
+        "ms": 73,
         "ultimo_error": null
       },
       "social_apewisdom": {
         "ok": 1,
         "fallos": 0,
-        "ms": 957,
+        "ms": 2235,
         "ultimo_error": null
       }
     }
@@ -30725,6 +30727,16 @@
       "descartados": 1,
       "motivos": {
         "score N<N": 1
+      }
+    },
+    {
+      "fecha": "2026-12-03",
+      "hora_utc": "16:03",
+      "candidatos": 1,
+      "ejecutados": 0,
+      "descartados": 1,
+      "motivos": {
+        "runup N%>N%": 1
       }
     }
   ],
