@@ -27678,114 +27678,129 @@
     }
   ],
   "ejecucion_apertura": {
-    "fecha": "2026-12-03",
-    "hora_utc": "19:37",
-    "min_desde_apertura": 307.0,
+    "fecha": "2026-12-04",
+    "hora_utc": "14:37",
+    "min_desde_apertura": 7.3,
     "real_activa": false,
     "real_motivo": "auto: paper aún no demuestra edge (gate_real_ok=false)",
     "ejecutados": [],
     "descartados": [
-      "AAPL: score 5.5<6.0",
-      "CRWD: score 5.5<6.0"
+      "META: max entradas/día paper",
+      "AAPL: max entradas/día paper",
+      "CRM: max entradas/día paper",
+      "CRWD: max entradas/día paper"
     ],
     "ajustes_fuentes": {
+      "META": {
+        "base": 6.88,
+        "paper": 7.48,
+        "real": 6.88,
+        "partes": {
+          "analistas": 0.2,
+          "sector": 0.4
+        }
+      },
       "AAPL": {
-        "base": 5.0,
-        "paper": 5.55,
-        "real": 5.0,
+        "base": 6.88,
+        "paper": 7.13,
+        "real": 6.88,
         "partes": {
           "insiders": -0.3,
-          "analistas": 0.8,
-          "sector": -0.15,
-          "social": 0.2
+          "analistas": 0.55
+        }
+      },
+      "CRM": {
+        "base": 6.88,
+        "paper": 7.08,
+        "real": 6.88,
+        "partes": {
+          "analistas": 0.2
         }
       },
       "CRWD": {
-        "base": 5.62,
-        "paper": 5.47,
-        "real": 5.47,
+        "base": 6.88,
+        "paper": 6.68,
+        "real": 6.68,
         "partes": {
           "insiders": -0.3,
           "analistas": -0.15,
-          "opciones": 0.25,
-          "sector": -0.15,
-          "social": 0.2
+          "opciones": 0.25
         }
       }
     }
   },
   "fuentes_extra": {
     "_doc": "scripts/fuentes_extra.py: SEC Form 4, analistas, opciones, corto, sector, Reddit (ApeWisdom), FRED y Fear&Greed. Ajuste acotado ±2; paper usa el ajuste completo, real solo la parte negativa. Una fuente caída = ajuste 0.",
-    "ts": "2026-12-03T19:37Z",
+    "ts": "2026-12-04T14:37Z",
     "macro": {
       "hy_oas": 3.48,
       "hy_cambio_20": 0.16,
       "nfci": -0.407,
-      "curva_10a2a": 0.21,
-      "credito_hyg_ief_20": -0.07,
-      "fear_greed": 47.3,
+      "curva_10a2a": 0.22,
+      "credito_hyg_ief_20": 0.31,
+      "fear_greed": 42.5,
       "regimen": "neutral",
       "ajuste": 0.0
     },
     "estado": {
-      "cnn_fear_greed": {
-        "ok": 1,
-        "fallos": 0,
-        "ms": 39,
-        "ultimo_error": null
-      },
       "fred": {
         "ok": 3,
         "fallos": 0,
-        "ms": 731,
+        "ms": 756,
+        "ultimo_error": null
+      },
+      "cnn_fear_greed": {
+        "ok": 1,
+        "fallos": 0,
+        "ms": 206,
         "ultimo_error": null
       },
       "credito_hyg_ief": {
         "ok": 1,
         "fallos": 0,
-        "ms": 823,
+        "ms": 278,
         "ultimo_error": null
       },
       "yahoo_ficha": {
-        "ok": 2,
+        "ok": 4,
         "fallos": 0,
-        "ms": 403,
+        "ms": 1399,
         "ultimo_error": null
       },
       "insiders_sec": {
-        "ok": 2,
+        "ok": 4,
         "fallos": 0,
         "ms": 0,
         "ultimo_error": null
       },
       "insiders": {
-        "ok": 2,
+        "ok": 4,
         "fallos": 0,
-        "ms": 4883,
+        "ms": 24753,
         "ultimo_error": null
       },
       "yahoo_analistas": {
-        "ok": 2,
+        "ok": 4,
         "fallos": 0,
-        "ms": 195,
+        "ms": 354,
         "ultimo_error": null
       },
       "yahoo_opciones": {
-        "ok": 2,
+        "ok": 4,
         "fallos": 0,
-        "ms": 247,
+        "ms": 741,
         "ultimo_error": null
       },
       "sector_alpaca": {
-        "ok": 2,
+        "ok": 4,
         "fallos": 0,
-        "ms": 58,
+        "ms": 367,
         "ultimo_error": null
       },
       "social_apewisdom": {
-        "ok": 2,
+        "ok": 4,
         "fallos": 0,
-        "ms": 1841,
+        "ms": 775,
         "ultimo_error": null
       }
     }
@@ -30866,6 +30881,16 @@
       "descartados": 2,
       "motivos": {
         "score N<N": 2
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "hora_utc": "14:37",
+      "candidatos": 4,
+      "ejecutados": 0,
+      "descartados": 4,
+      "motivos": {
+        "max entradas/día paper": 4
       }
     }
   ],
