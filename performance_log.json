@@ -24977,14 +24977,14 @@
     "verificado_contra": "BLS release schedule via WebSearch 2026-09-09"
   },
   "fuentes_estado": {
-    "ts": "2026-12-09T06:04Z",
+    "ts": "2026-12-09T14:36Z",
     "earningswhispers": {
       "ok": false,
       "detalle": "HTTP 410"
     },
     "nasdaq_calendar": {
       "ok": true,
-      "detalle": "40 filas"
+      "detalle": "39 filas"
     },
     "alpaca_datos": {
       "ok": true,
@@ -25013,15 +25013,15 @@
       },
       "credito_hyg_ief": {
         "ok": true,
-        "detalle": "{'rel20': -0.51}"
+        "detalle": "{'rel20': -1.01}"
       },
       "cnn_fear_greed": {
         "ok": true,
-        "detalle": "{'score': 30.6, 'rating': 'fear'}"
+        "detalle": "{'score': 29.2, 'rating': 'fear'}"
       },
       "apewisdom": {
         "ok": true,
-        "detalle": "{'en_ranking': True, 'rank': 1, 'menciones': 937, 'menciones_24h_antes': 1246, 'ratio_24h': 0.75}"
+        "detalle": "{'en_ranking': True, 'rank': 1, 'menciones': 1084, 'menciones_24h_antes': 1077, 'ratio_24h': 1.01}"
       },
       "yahoo_analistas": {
         "ok": true,
@@ -25029,7 +25029,7 @@
       },
       "yahoo_opciones": {
         "ok": true,
-        "detalle": "C/P 0.99"
+        "detalle": "C/P 0.71"
       },
       "yahoo_ficha": {
         "ok": true,
@@ -25037,18 +25037,18 @@
       },
       "sector_alpaca": {
         "ok": true,
-        "detalle": "{'etf': 'XLK', 'rs5': -1.68, 'rs20': -2.86}"
+        "detalle": "{'etf': 'XLK', 'rs5': -0.63, 'rs20': -2.02}"
       }
     }
   },
   "ew_pipeline_gha": {
-    "ts": "2026-12-09T06:04Z",
+    "ts": "2026-12-09T14:36Z",
     "entrada": "2026-12-09",
     "salida": "2026-12-10",
     "eventos": 22,
     "evaluados": 5,
     "macro": {
-      "vix": 21.83,
+      "vix": 21.85,
       "spy_above_ma50": false
     },
     "top": [
@@ -25081,14 +25081,14 @@
       },
       {
         "ticker": "PL",
-        "score": 0.0,
+        "score": 1.0,
         "earnings_fecha": "2026-12-10",
         "earnings_timing": "AMC",
         "score_breakdown": {
           "beat_rate": 1.0,
           "reaccion": -0.5,
           "revisiones": 0.0,
-          "momentum5d": 0.0,
+          "momentum5d": 1.0,
           "macro": -0.5
         }
       },
@@ -25106,12 +25106,14 @@
         }
       },
       {
-        "ticker": "MSB",
+        "ticker": "FIZZ",
         "score": 0.0,
-        "earnings_fecha": "2026-12-11",
-        "earnings_timing": "desconocido",
+        "earnings_fecha": "2026-12-10",
+        "earnings_timing": "AMC",
         "score_breakdown": {
           "beat_rate": -1.0,
+          "reaccion": 0.2,
+          "revisiones": 0.0,
           "momentum5d": 0.0,
           "macro": -0.5
         }
@@ -25129,35 +25131,35 @@
   },
   "ew_cache": {
     "_doc": "Datos de EarningsWhispers obtenidos por GitHub Actions (API con Referer). Úsalos si no puedes llamar a la API. calendario: releaseTime 1=BMO, 3=AMC; total=nº analistas.",
-    "ts": "2026-12-09T06:04Z",
+    "ts": "2026-12-09T14:36Z",
     "calendario": {
       "2026-12-09": [
-        {
-          "ticker": "CHWY",
-          "company": "Chewy, Inc.",
-          "releaseTime": 1,
-          "total": 7,
-          "fuente": "ew"
-        },
         {
           "ticker": "PLAB",
           "company": "Photronics, Inc.",
           "releaseTime": 1,
-          "total": 7,
+          "total": 11,
           "fuente": "ew"
         },
         {
           "ticker": "CGNT",
           "company": "Cognyte Software Ltd.",
           "releaseTime": 1,
-          "total": 6,
+          "total": 9,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "CHWY",
+          "company": "Chewy, Inc.",
+          "releaseTime": 1,
+          "total": 8,
           "fuente": "ew"
         },
         {
           "ticker": "JILL",
           "company": "J.Jill, Inc.",
           "releaseTime": 1,
-          "total": 5,
+          "total": 6,
           "fuente": "ew"
         },
         {
@@ -25175,22 +25177,36 @@
           "fuente": "ew"
         },
         {
+          "ticker": "SIF",
+          "company": "SIFCO Industries Inc",
+          "releaseTime": 1,
+          "total": 0,
+          "fuente": "ew"
+        },
+        {
           "ticker": "AVGO",
           "company": "Broadcom Inc.",
           "releaseTime": 3,
-          "total": 75,
+          "total": 83,
           "fuente": "ew"
         },
         {
           "ticker": "ADBE",
           "company": "Adobe Inc.",
           "releaseTime": 3,
-          "total": 25,
+          "total": 29,
           "fuente": "ew"
         },
         {
           "ticker": "SPWH",
           "company": "Sportsman's Warehouse Holdings, Inc.",
+          "releaseTime": 3,
+          "total": 5,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "MTN",
+          "company": "Vail Resorts, Inc.",
           "releaseTime": 3,
           "total": 3,
           "fuente": "ew"
@@ -25198,13 +25214,6 @@
         {
           "ticker": "JACK",
           "company": "Jack in the Box, Inc.",
-          "releaseTime": 3,
-          "total": 2,
-          "fuente": "ew"
-        },
-        {
-          "ticker": "MTN",
-          "company": "Vail Resorts, Inc.",
           "releaseTime": 3,
           "total": 2,
           "fuente": "ew"
@@ -25315,13 +25324,6 @@
           "fuente": "nasdaq"
         },
         {
-          "ticker": "ELVA",
-          "company": "Electrovaya Inc.",
-          "releaseTime": null,
-          "total": 4,
-          "fuente": "nasdaq"
-        },
-        {
           "ticker": "EH",
           "company": "EHang Holdings Limited",
           "releaseTime": null,
@@ -25345,13 +25347,6 @@
         {
           "ticker": "HNNA",
           "company": "Hennessy Advisors, Inc.",
-          "releaseTime": null,
-          "total": 5,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "NTRB",
-          "company": "Nutriband Inc.",
           "releaseTime": null,
           "total": 5,
           "fuente": "nasdaq"
@@ -25450,6 +25445,13 @@
           "fuente": "ew"
         },
         {
+          "ticker": "DLMAF",
+          "company": "Dollarama Inc.",
+          "releaseTime": 1,
+          "total": 1,
+          "fuente": "ew"
+        },
+        {
           "ticker": "DLTH",
           "company": "Duluth Holdings Inc.",
           "releaseTime": 1,
@@ -25485,6 +25487,13 @@
           "fuente": "ew"
         },
         {
+          "ticker": "CVALF",
+          "company": "Covalon Technologies Ltd.",
+          "releaseTime": 1,
+          "total": 0,
+          "fuente": "ew"
+        },
+        {
           "ticker": "IMPP",
           "company": "Imperial Petroleum Inc.",
           "releaseTime": 1,
@@ -25508,6 +25517,13 @@
         {
           "ticker": "RENT",
           "company": "Rent the Runway, Inc.",
+          "releaseTime": 1,
+          "total": 0,
+          "fuente": "ew"
+        },
+        {
+          "ticker": "VZLA",
+          "company": "Vizsla Silver Corp.",
           "releaseTime": 1,
           "total": 0,
           "fuente": "ew"
@@ -25571,9 +25587,9 @@
         {
           "ticker": "FIZZ",
           "company": "National Beverage Corp.",
-          "releaseTime": null,
-          "total": 2,
-          "fuente": "nasdaq"
+          "releaseTime": 3,
+          "total": 0,
+          "fuente": "ew"
         },
         {
           "ticker": "HUBG",
@@ -25583,31 +25599,10 @@
           "fuente": "nasdaq"
         },
         {
-          "ticker": "VZLA",
-          "company": "Vizsla Silver Corp.",
-          "releaseTime": null,
-          "total": 0,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "UROY",
-          "company": "Uranium Royalty Corp.",
-          "releaseTime": null,
-          "total": 1,
-          "fuente": "nasdaq"
-        },
-        {
           "ticker": "QUIT",
           "company": "Achieve Life Sciences, Inc. ",
           "releaseTime": null,
           "total": 5,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "MEI",
-          "company": "Methode Electronics, Inc.",
-          "releaseTime": 1,
-          "total": 1,
           "fuente": "nasdaq"
         },
         {
@@ -25625,13 +25620,6 @@
           "fuente": "nasdaq"
         },
         {
-          "ticker": "DOYU",
-          "company": "DouYu International Holdings Limited",
-          "releaseTime": null,
-          "total": 2,
-          "fuente": "nasdaq"
-        },
-        {
           "ticker": "MAYS",
           "company": "J. W. Mays, Inc.",
           "releaseTime": null,
@@ -25642,7 +25630,7 @@
           "ticker": "LITB",
           "company": "LightInTheBox Holding Co., Ltd.",
           "releaseTime": 1,
-          "total": 2,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -25677,14 +25665,14 @@
           "ticker": "PRT",
           "company": "PermRock Royalty Trust",
           "releaseTime": null,
-          "total": 2,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
           "ticker": "DTSS",
           "company": "Datasea Intelligent Technology Ltd.",
           "releaseTime": null,
-          "total": 2,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -25728,7 +25716,7 @@
           "ticker": "MSB",
           "company": "Mesabi Trust",
           "releaseTime": null,
-          "total": 0,
+          "total": 1,
           "fuente": "nasdaq"
         },
         {
@@ -25742,7 +25730,7 @@
           "ticker": "SIDU",
           "company": "Sidus Space, Inc.",
           "releaseTime": null,
-          "total": 0,
+          "total": 1,
           "fuente": "nasdaq"
         },
         {
@@ -25763,19 +25751,12 @@
           "ticker": "PVL",
           "company": "Permianville Royalty Trust",
           "releaseTime": null,
-          "total": 0,
+          "total": 1,
           "fuente": "nasdaq"
         },
         {
           "ticker": "TOUR",
           "company": "Tuniu Corporation",
-          "releaseTime": null,
-          "total": 1,
-          "fuente": "nasdaq"
-        },
-        {
-          "ticker": "ZDGE",
-          "company": "Zedge, Inc.",
           "releaseTime": null,
           "total": 1,
           "fuente": "nasdaq"
@@ -25798,7 +25779,7 @@
           "ticker": "CELU",
           "company": "Celularity Inc.",
           "releaseTime": null,
-          "total": 0,
+          "total": 1,
           "fuente": "nasdaq"
         },
         {
@@ -25828,7 +25809,7 @@
           "ticker": "ORCL",
           "company": "Oracle Corporation",
           "releaseTime": 3,
-          "total": 39,
+          "total": 40,
           "fuente": "ew"
         },
         {
@@ -25884,14 +25865,14 @@
           "ticker": "HTT",
           "company": "High Templar Tech Limited",
           "releaseTime": null,
-          "total": 0,
+          "total": 2,
           "fuente": "nasdaq"
         },
         {
           "ticker": "AIV",
           "company": "Apartment Investment and Management Company",
           "releaseTime": null,
-          "total": 0,
+          "total": 2,
           "fuente": "nasdaq"
         },
         {
@@ -25916,17 +25897,10 @@
           "fuente": "nasdaq"
         },
         {
-          "ticker": "COE",
-          "company": "51Talk Online Education Group",
-          "releaseTime": null,
-          "total": 0,
-          "fuente": "nasdaq"
-        },
-        {
           "ticker": "GDC",
           "company": "GD Culture Group Limited",
           "releaseTime": null,
-          "total": 0,
+          "total": 2,
           "fuente": "nasdaq"
         },
         {
@@ -25981,10 +25955,73 @@
           "fuente": "ew"
         },
         {
+          "ticker": "BHP",
+          "company": "BHP Group Limited",
+          "releaseTime": null,
+          "total": 0,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "HEI.A",
+          "company": "Heico Corporation",
+          "releaseTime": 3,
+          "total": 3,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "DRVN",
+          "company": "Driven Brands Holdings Inc.",
+          "releaseTime": null,
+          "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "ZENA",
+          "company": "ZenaTech, Inc.",
+          "releaseTime": null,
+          "total": 1,
+          "fuente": "nasdaq"
+        },
+        {
           "ticker": "CSPI",
           "company": "CSP Inc.",
           "releaseTime": null,
+          "total": 3,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "HERE",
+          "company": "Here Group Limited",
+          "releaseTime": null,
+          "total": 0,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "DAVA",
+          "company": "Endava plc",
+          "releaseTime": null,
           "total": 2,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "AVXL",
+          "company": "Anavex Life Sciences Corp.",
+          "releaseTime": null,
+          "total": 1,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "EVTL",
+          "company": "Vertical Aerospace Ltd.",
+          "releaseTime": null,
+          "total": 3,
+          "fuente": "nasdaq"
+        },
+        {
+          "ticker": "YRD",
+          "company": "Yiren Digital Ltd.",
+          "releaseTime": null,
+          "total": 0,
           "fuente": "nasdaq"
         },
         {
@@ -26005,7 +26042,7 @@
         "earnings_timing": "AMC",
         "beat_rate": 62.5,
         "reaccion_media_pct": -2.89,
-        "score": 0.0
+        "score": 1.0
       },
       "COST": {
         "consenso_eps": null,
@@ -26037,18 +26074,78 @@
         "reaccion_media_pct": 8.47,
         "score": 3.0
       },
-      "MSB": {
+      "FIZZ": {
         "consenso_eps": null,
         "whisper": null,
         "asimetria_pct": null,
-        "earnings_fecha": "2026-12-11",
-        "earnings_timing": "desconocido",
-        "beat_rate": 37.5,
-        "reaccion_media_pct": null,
+        "earnings_fecha": "2026-12-10",
+        "earnings_timing": "AMC",
+        "beat_rate": 0.0,
+        "reaccion_media_pct": 0.53,
         "score": 0.0
       }
     },
     "resultados_hoy": [
+      {
+        "ticker": "CGNT",
+        "epsDate": "2026-12-09T07:30:00",
+        "eps": 0.11,
+        "estimate": 0.05,
+        "whisper": 999,
+        "revenue": 113.301,
+        "revenueEstimate": 113.6,
+        "earningsSurprise": 1.2,
+        "revenueSurprise": -0.0026320422535211266,
+        "subject": "Cognyte Software Beat Consensus Estimates, Reaffirms"
+      },
+      {
+        "ticker": "CPB",
+        "epsDate": "2026-12-09T07:15:00",
+        "eps": 0.45,
+        "estimate": 0.44,
+        "whisper": 0.46,
+        "revenue": 2643.0,
+        "revenueEstimate": 2580.0,
+        "earningsSurprise": -0.021739130434782608,
+        "revenueSurprise": 0.02441860465116279,
+        "subject": "Campbell's Missed Expectations, Reaffirms"
+      },
+      {
+        "ticker": "CHWY",
+        "epsDate": "2026-12-09T07:05:00",
+        "eps": 0.39,
+        "estimate": 0.37,
+        "whisper": 0.4,
+        "revenue": 3375.1,
+        "revenueEstimate": 3350.0,
+        "earningsSurprise": -0.025,
+        "revenueSurprise": 0.007492537313432836,
+        "subject": "Chewy Missed Expectations, Sees Revenue Above Estimates"
+      },
+      {
+        "ticker": "PLAB",
+        "epsDate": "2026-12-09T07:00:00",
+        "eps": 0.55,
+        "estimate": 0.47,
+        "whisper": 0.57,
+        "revenue": 220.33,
+        "revenueEstimate": 217.88,
+        "earningsSurprise": -0.03508771929824561,
+        "revenueSurprise": 0.011244721865246925,
+        "subject": "Photronics Missed Expectations, Guides Below Estimates"
+      },
+      {
+        "ticker": "JILL",
+        "epsDate": "2026-12-09T06:45:00",
+        "eps": 0.59,
+        "estimate": 0.59,
+        "whisper": 999,
+        "revenue": 150.984,
+        "revenueEstimate": 156.4,
+        "earningsSurprise": 0,
+        "revenueSurprise": -0.03462915601023018,
+        "subject": "J.Jill Reported In-line with Estimates, Lowers Guidance"
+      },
       {
         "ticker": "BNED",
         "epsDate": "2026-12-08T17:24:00",
@@ -26146,6 +26243,42 @@
         "subject": "lululemon athletica inc. Beat Expectations, Guides Below Estimates"
       },
       {
+        "ticker": "WOOF",
+        "epsDate": "2026-12-08T16:05:00",
+        "eps": 0.0,
+        "estimate": 0.04,
+        "whisper": 0.05,
+        "revenue": 1460.2,
+        "revenueEstimate": 1470.0,
+        "earningsSurprise": -1,
+        "revenueSurprise": -0.006666666666666667,
+        "subject": "Petco Health and Wellness Company Missed Expectations, Lowers Guidance"
+      },
+      {
+        "ticker": "WOOF",
+        "epsDate": "2026-12-08T16:05:00",
+        "eps": 0.0,
+        "estimate": 0.05,
+        "whisper": 0.05,
+        "revenue": 1460.2,
+        "revenueEstimate": 1470.0,
+        "earningsSurprise": -1,
+        "revenueSurprise": -0.006666666666666667,
+        "subject": "Petco Health and Wellness Company Missed Expectations, Lowers Guidance"
+      },
+      {
+        "ticker": "WOOF",
+        "epsDate": "2026-12-08T16:05:00",
+        "eps": 0.0,
+        "estimate": 0.05,
+        "whisper": 0.05,
+        "revenue": 1460.2,
+        "revenueEstimate": 1470.0,
+        "earningsSurprise": -1,
+        "revenueSurprise": -0.006666666666666667,
+        "subject": "Petco Health and Wellness Company Missed Expectations, Lowers Guidance"
+      },
+      {
         "ticker": "NAVN",
         "epsDate": "2026-12-08T16:05:00",
         "eps": 0.16,
@@ -26156,18 +26289,6 @@
         "earningsSurprise": 0.06666666666666667,
         "revenueSurprise": 0.07531456432840516,
         "subject": "Navan Beat Expectations, Sees Revenue Above Estimates"
-      },
-      {
-        "ticker": "MAMA",
-        "epsDate": "2026-12-08T16:05:00",
-        "eps": -0.03,
-        "estimate": 0.06,
-        "whisper": 0.05,
-        "revenue": 53.885,
-        "revenueEstimate": 56.35,
-        "earningsSurprise": -1.6,
-        "revenueSurprise": -0.043744454303460516,
-        "subject": "Mama’s Creations, Inc. Missed Expectations"
       },
       {
         "ticker": "BRZE",
@@ -26182,16 +26303,16 @@
         "subject": "Braze Beat Expectations"
       },
       {
-        "ticker": "WOOF",
+        "ticker": "MAMA",
         "epsDate": "2026-12-08T16:05:00",
-        "eps": 0.0,
-        "estimate": 0.04,
+        "eps": -0.03,
+        "estimate": 0.06,
         "whisper": 0.05,
-        "revenue": 1460.2,
-        "revenueEstimate": 1470.0,
-        "earningsSurprise": -1,
-        "revenueSurprise": -0.006666666666666667,
-        "subject": "Petco Health and Wellness Company Missed Expectations, Lowers Guidance"
+        "revenue": 53.885,
+        "revenueEstimate": 56.35,
+        "earningsSurprise": -1.6,
+        "revenueSurprise": -0.043744454303460516,
+        "subject": "Mama’s Creations, Inc. Missed Expectations"
       },
       {
         "ticker": "GLOO",
@@ -26242,18 +26363,6 @@
         "subject": "Antalpha Platform Holding Beat Consensus Estimates, Sees Revenue Below Estimates"
       },
       {
-        "ticker": "CNM",
-        "epsDate": "2026-12-08T07:30:00",
-        "eps": 0.91,
-        "estimate": 0.88,
-        "whisper": 0.89,
-        "revenue": 2125.0,
-        "revenueEstimate": 2130.0,
-        "earningsSurprise": 0.02247191011235955,
-        "revenueSurprise": -0.002347417840375587,
-        "subject": "Core & Main Beat Expectations, Reaffirms Revenue Guidance"
-      },
-      {
         "ticker": "CBAT",
         "epsDate": "2026-12-08T07:30:00",
         "eps": -0.07,
@@ -26264,6 +26373,18 @@
         "earningsSurprise": null,
         "revenueSurprise": null,
         "subject": "CBAK Energy Technology Limited Reported Earnings"
+      },
+      {
+        "ticker": "CNM",
+        "epsDate": "2026-12-08T07:30:00",
+        "eps": 0.91,
+        "estimate": 0.88,
+        "whisper": 0.89,
+        "revenue": 2125.0,
+        "revenueEstimate": 2130.0,
+        "earningsSurprise": 0.02247191011235955,
+        "revenueSurprise": -0.002347417840375587,
+        "subject": "Core & Main Beat Expectations, Reaffirms Revenue Guidance"
       },
       {
         "ticker": "WLY",
@@ -26302,18 +26423,6 @@
         "subject": "G-III Apparel Group, Beat Expectations, Provides Mixed Guidance"
       },
       {
-        "ticker": "UNFI",
-        "epsDate": "2026-12-08T07:00:00",
-        "eps": 0.81,
-        "estimate": 0.67,
-        "whisper": 999,
-        "revenue": 7777.0,
-        "revenueEstimate": 7810.0,
-        "earningsSurprise": 0.208955223880597,
-        "revenueSurprise": -0.004225352112676056,
-        "subject": "United Natural Foods Beat Consensus Estimates, Reaffirms"
-      },
-      {
         "ticker": "SAIL",
         "epsDate": "2026-12-08T07:00:00",
         "eps": 0.08,
@@ -26324,6 +26433,18 @@
         "earningsSurprise": -0.1111111111111111,
         "revenueSurprise": -0.0008393394763251529,
         "subject": "SailPoint Missed Expectations, Sees Revenue Below Estimates"
+      },
+      {
+        "ticker": "UNFI",
+        "epsDate": "2026-12-08T07:00:00",
+        "eps": 0.81,
+        "estimate": 0.67,
+        "whisper": 999,
+        "revenue": 7777.0,
+        "revenueEstimate": 7810.0,
+        "earningsSurprise": 0.208955223880597,
+        "revenueSurprise": -0.004225352112676056,
+        "subject": "United Natural Foods Beat Consensus Estimates, Reaffirms"
       },
       {
         "ticker": "OLLI",
@@ -26350,18 +26471,6 @@
         "subject": "AutoZone Beat Expectations"
       },
       {
-        "ticker": "KFY",
-        "epsDate": "2026-12-08T06:45:00",
-        "eps": 1.42,
-        "estimate": 1.36,
-        "whisper": 999,
-        "revenue": 904.704,
-        "revenueEstimate": 869.4,
-        "earningsSurprise": 0.04411764705882353,
-        "revenueSurprise": 0.040607315389924084,
-        "subject": "Korn Ferry Beat Consensus Estimates, Guides In-line"
-      },
-      {
         "ticker": "DBI",
         "epsDate": "2026-12-08T06:45:00",
         "eps": 0.31,
@@ -26372,6 +26481,18 @@
         "earningsSurprise": 0.24,
         "revenueSurprise": -0.006055263157894737,
         "subject": "Designer Brands Beat Consensus Estimates, Revises Guidance"
+      },
+      {
+        "ticker": "KFY",
+        "epsDate": "2026-12-08T06:45:00",
+        "eps": 1.42,
+        "estimate": 1.36,
+        "whisper": 999,
+        "revenue": 904.704,
+        "revenueEstimate": 869.4,
+        "earningsSurprise": 0.04411764705882353,
+        "revenueSurprise": 0.040607315389924084,
+        "subject": "Korn Ferry Beat Consensus Estimates, Guides In-line"
       },
       {
         "ticker": "THO",
