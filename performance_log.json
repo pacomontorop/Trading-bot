@@ -26449,36 +26449,21 @@
   ],
   "ejecucion_apertura": {
     "fecha": "2026-12-17",
-    "hora_utc": "15:53",
-    "min_desde_apertura": 83.0,
+    "hora_utc": "16:53",
+    "min_desde_apertura": 143.8,
     "real_activa": false,
     "real_motivo": "auto: paper aún no demuestra edge (gate_real_ok=false)",
     "ejecutados": [],
     "descartados": [
-      "NVDA: runup +8.7%>5%",
-      "MSFT: max entradas/día paper",
-      "TSLA: max entradas/día paper",
-      "SMCI: score 5.7<6.0"
+      "SMH: runup +6.8%>5%",
+      "TSLA: max entradas/día paper"
     ],
     "ajustes_fuentes": {
-      "NVDA": {
+      "SMH": {
         "base": 6.88,
-        "paper": 7.53,
-        "real": 6.88,
+        "paper": 6.68,
+        "real": 6.68,
         "partes": {
-          "analistas": 0.2,
-          "opciones": 0.25,
-          "sector": 0.4,
-          "macro": -0.2
-        }
-      },
-      "MSFT": {
-        "base": 6.88,
-        "paper": 7.03,
-        "real": 6.88,
-        "partes": {
-          "analistas": 0.2,
-          "sector": 0.15,
           "macro": -0.2
         }
       },
@@ -26490,92 +26475,81 @@
           "sector": -0.15,
           "macro": -0.2
         }
-      },
-      "SMCI": {
-        "base": 5.25,
-        "paper": 5.65,
-        "real": 5.25,
-        "partes": {
-          "analistas": 0.2,
-          "opciones": 0.25,
-          "sector": 0.15,
-          "macro": -0.2
-        }
       }
     }
   },
   "fuentes_extra": {
     "_doc": "scripts/fuentes_extra.py: SEC Form 4, analistas, opciones, corto, sector, Reddit (ApeWisdom), FRED y Fear&Greed. Ajuste acotado ±2; paper usa el ajuste completo, real solo la parte negativa. Una fuente caída = ajuste 0.",
-    "ts": "2026-12-17T15:53Z",
+    "ts": "2026-12-17T16:53Z",
     "macro": {
       "hy_oas": 3.89,
       "hy_cambio_20": 0.42,
       "nfci": -0.433,
       "curva_10a2a": 0.19,
-      "credito_hyg_ief_20": -1.16,
-      "fear_greed": 30.6,
+      "credito_hyg_ief_20": -1.0,
+      "fear_greed": 31.5,
       "regimen": "cautela",
       "ajuste": -0.2
     },
     "estado": {
-      "credito_hyg_ief": {
-        "ok": 1,
-        "fallos": 0,
-        "ms": 76,
-        "ultimo_error": null
-      },
       "fred": {
         "ok": 3,
         "fallos": 0,
-        "ms": 670,
+        "ms": 777,
         "ultimo_error": null
       },
       "cnn_fear_greed": {
         "ok": 1,
         "fallos": 0,
-        "ms": 128,
+        "ms": 232,
+        "ultimo_error": null
+      },
+      "credito_hyg_ief": {
+        "ok": 1,
+        "fallos": 0,
+        "ms": 433,
         "ultimo_error": null
       },
       "yahoo_ficha": {
-        "ok": 4,
+        "ok": 2,
         "fallos": 0,
-        "ms": 844,
+        "ms": 367,
         "ultimo_error": null
       },
       "insiders_sec": {
-        "ok": 4,
+        "ok": 2,
         "fallos": 0,
         "ms": 0,
         "ultimo_error": null
       },
       "insiders": {
-        "ok": 4,
+        "ok": 2,
         "fallos": 0,
-        "ms": 15954,
+        "ms": 1124,
         "ultimo_error": null
       },
       "yahoo_analistas": {
-        "ok": 4,
+        "ok": 2,
         "fallos": 0,
-        "ms": 330,
+        "ms": 220,
         "ultimo_error": null
       },
       "yahoo_opciones": {
-        "ok": 4,
+        "ok": 2,
         "fallos": 0,
-        "ms": 823,
+        "ms": 278,
         "ultimo_error": null
       },
       "sector_alpaca": {
-        "ok": 4,
+        "ok": 2,
         "fallos": 0,
-        "ms": 128,
+        "ms": 416,
         "ultimo_error": null
       },
       "social_apewisdom": {
-        "ok": 4,
+        "ok": 2,
         "fallos": 0,
-        "ms": 50176,
+        "ms": 733,
         "ultimo_error": null
       }
     }
@@ -30173,6 +30147,17 @@
         "max entradas/día paper": 2,
         "runup N%>N%": 1,
         "score N<N": 1
+      }
+    },
+    {
+      "fecha": "2026-12-17",
+      "hora_utc": "16:53",
+      "candidatos": 2,
+      "ejecutados": 0,
+      "descartados": 2,
+      "motivos": {
+        "runup N%>N%": 1,
+        "max entradas/día paper": 1
       }
     }
   ],
