@@ -26439,8 +26439,8 @@
   ],
   "ejecucion_apertura": {
     "fecha": "2026-12-21",
-    "hora_utc": "15:53",
-    "min_desde_apertura": 83.0,
+    "hora_utc": "16:52",
+    "min_desde_apertura": 142.5,
     "real_activa": false,
     "real_motivo": "auto: paper aún no demuestra edge (gate_real_ok=false)",
     "ejecutados": [],
@@ -26449,14 +26449,14 @@
   },
   "fuentes_extra": {
     "_doc": "scripts/fuentes_extra.py: SEC Form 4, analistas, opciones, corto, sector, Reddit (ApeWisdom), FRED y Fear&Greed. Ajuste acotado ±2; paper usa el ajuste completo, real solo la parte negativa. Una fuente caída = ajuste 0.",
-    "ts": "2026-12-21T15:53Z",
+    "ts": "2026-12-21T16:52Z",
     "macro": {
-      "hy_oas": null,
-      "hy_cambio_20": null,
+      "hy_oas": 3.65,
+      "hy_cambio_20": -0.11,
       "nfci": null,
       "curva_10a2a": null,
-      "credito_hyg_ief_20": 0.96,
-      "fear_greed": 40.5,
+      "credito_hyg_ief_20": 0.89,
+      "fear_greed": 40.0,
       "regimen": "neutral",
       "ajuste": 0.0
     },
@@ -26464,20 +26464,20 @@
       "cnn_fear_greed": {
         "ok": 1,
         "fallos": 0,
-        "ms": 85,
+        "ms": 102,
         "ultimo_error": null
-      },
-      "fred": {
-        "ok": 0,
-        "fallos": 3,
-        "ms": 345,
-        "ultimo_error": "RuntimeError: HTTP 403"
       },
       "credito_hyg_ief": {
         "ok": 1,
         "fallos": 0,
-        "ms": 450,
+        "ms": 104,
         "ultimo_error": null
+      },
+      "fred": {
+        "ok": 1,
+        "fallos": 2,
+        "ms": 588,
+        "ultimo_error": "RuntimeError: HTTP 403"
       }
     }
   },
@@ -30198,6 +30198,14 @@
     {
       "fecha": "2026-12-21",
       "hora_utc": "15:53",
+      "candidatos": 0,
+      "ejecutados": 0,
+      "descartados": 0,
+      "motivos": {}
+    },
+    {
+      "fecha": "2026-12-21",
+      "hora_utc": "16:52",
       "candidatos": 0,
       "ejecutados": 0,
       "descartados": 0,
