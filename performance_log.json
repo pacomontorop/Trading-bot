@@ -26070,121 +26070,112 @@
   ],
   "ejecucion_apertura": {
     "fecha": "2026-12-30",
-    "hora_utc": "14:52",
-    "min_desde_apertura": 22.8,
+    "hora_utc": "15:53",
+    "min_desde_apertura": 83.6,
     "real_activa": false,
     "real_motivo": "auto: paper aún no demuestra edge (gate_real_ok=false)",
     "ejecutados": [],
     "descartados": [
-      "PLTR: max entradas/día paper",
-      "CRWD: runup +5.7%>5%",
-      "DELL: score 5.2<6.0"
+      "CRWD: runup +6.6%>5%",
+      "PLTR: score 5.9<6.0"
     ],
     "ajustes_fuentes": {
-      "PLTR": {
-        "base": 8.75,
-        "paper": 8.8,
-        "real": 8.75,
+      "CRWD": {
+        "base": 7.12,
+        "paper": 7.62,
+        "real": 7.12,
         "partes": {
           "insiders": -0.3,
+          "analistas": 0.15,
+          "opciones": 0.5,
+          "sector": 0.15
+        }
+      },
+      "PLTR": {
+        "base": 5.62,
+        "paper": 5.92,
+        "real": 5.62,
+        "partes": {
+          "insiders": -0.3,
+          "opciones": 0.25,
           "sector": 0.15,
           "social": 0.2
-        }
-      },
-      "CRWD": {
-        "base": 8.75,
-        "paper": 8.3,
-        "real": 8.3,
-        "partes": {
-          "insiders": -0.3,
-          "analistas": -0.3,
-          "sector": 0.15
-        }
-      },
-      "DELL": {
-        "base": 5.25,
-        "paper": 5.2,
-        "real": 5.2,
-        "partes": {
-          "analistas": 0.2,
-          "opciones": -0.4,
-          "sector": 0.15
         }
       }
     }
   },
   "fuentes_extra": {
     "_doc": "scripts/fuentes_extra.py: SEC Form 4, analistas, opciones, corto, sector, Reddit (ApeWisdom), FRED y Fear&Greed. Ajuste acotado ±2; paper usa el ajuste completo, real solo la parte negativa. Una fuente caída = ajuste 0.",
-    "ts": "2026-12-30T14:52Z",
+    "ts": "2026-12-30T15:53Z",
     "macro": {
       "hy_oas": 3.51,
       "hy_cambio_20": -0.09,
       "nfci": -0.458,
       "curva_10a2a": 0.22,
-      "credito_hyg_ief_20": 0.17,
-      "fear_greed": 51.7,
+      "credito_hyg_ief_20": 0.12,
+      "fear_greed": 49.5,
       "regimen": "neutral",
       "ajuste": 0.0
     },
     "estado": {
-      "credito_hyg_ief": {
-        "ok": 1,
-        "fallos": 0,
-        "ms": 75,
-        "ultimo_error": null
-      },
       "fred": {
         "ok": 3,
         "fallos": 0,
-        "ms": 995,
+        "ms": 310,
         "ultimo_error": null
       },
       "cnn_fear_greed": {
         "ok": 1,
         "fallos": 0,
-        "ms": 194,
+        "ms": 117,
+        "ultimo_error": null
+      },
+      "credito_hyg_ief": {
+        "ok": 1,
+        "fallos": 0,
+        "ms": 639,
         "ultimo_error": null
       },
       "yahoo_ficha": {
-        "ok": 3,
+        "ok": 2,
         "fallos": 0,
-        "ms": 842,
+        "ms": 776,
         "ultimo_error": null
       },
       "insiders_sec": {
-        "ok": 3,
+        "ok": 2,
         "fallos": 0,
         "ms": 0,
         "ultimo_error": null
       },
       "insiders": {
-        "ok": 3,
+        "ok": 2,
         "fallos": 0,
-        "ms": 6486,
+        "ms": 7238,
         "ultimo_error": null
       },
       "yahoo_analistas": {
-        "ok": 3,
+        "ok": 2,
         "fallos": 0,
-        "ms": 228,
+        "ms": 229,
         "ultimo_error": null
       },
       "yahoo_opciones": {
-        "ok": 3,
+        "ok": 2,
         "fallos": 0,
-        "ms": 530,
+        "ms": 341,
         "ultimo_error": null
       },
       "sector_alpaca": {
-        "ok": 3,
+        "ok": 2,
         "fallos": 0,
-        "ms": 105,
+        "ms": 362,
         "ultimo_error": null
       },
       "social_apewisdom": {
-        "ok": 3,
+        "ok": 2,
         "fallos": 0,
-        "ms": 1152,
+        "ms": 909,
         "ultimo_error": null
       }
     }
@@ -30190,6 +30181,17 @@
       "descartados": 3,
       "motivos": {
         "max entradas/día paper": 1,
+        "runup N%>N%": 1,
+        "score N<N": 1
+      }
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora_utc": "15:53",
+      "candidatos": 2,
+      "ejecutados": 0,
+      "descartados": 2,
+      "motivos": {
         "runup N%>N%": 1,
         "score N<N": 1
       }
